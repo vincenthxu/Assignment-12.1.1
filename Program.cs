@@ -4,7 +4,17 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            List<(string note, string magazine)> testCases = new()
+            {
+                ("a", "b"),
+                ("aa", "ab"),
+                ("aa", "aab")
+            };
+
+            foreach (var testCase in testCases)
+            {
+                Console.WriteLine(IsRansomNoteable(testCase.note, testCase.magazine));
+            }
         }
 
         static bool IsRansomNoteable(string ransomNote, string magazine)
